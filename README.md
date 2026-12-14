@@ -26,7 +26,7 @@ I'm Max — a web developer and the person behind **[Build Build Studio](https:/
 | [Jimi IoT](https://buildbuild.studio/work/jimiiot) | B2B IoT solutions website |
 | [Bluemore Yachting](https://buildbuild.studio/work/bluemore-yachting) | Luxury charter platform |
 
-[Explore the studio →](https://buildbuild.studio) · [Start a project →](https://buildbuild.studio/start-a-project)
+[Explore the studio →](https://buildbuild.studio) · [Services →](https://buildbuild.studio/solutions) · [Selected work →](https://buildbuild.studio/work) · [Start a project →](https://buildbuild.studio/start-a-project)
 
 ## 🛠️ What I'm exploring
 
