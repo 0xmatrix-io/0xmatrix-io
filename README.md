@@ -12,4 +12,4 @@ I use this space to document my GitHub setup, profile customization experiments,
 
 ## Achievements
 
-My GitHub achievements and progress are tracked in [BADGES.md](BADGES.md).
+My notes on GitHub achievements live in [BADGES.md](BADGES.md).
