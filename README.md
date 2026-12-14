@@ -6,7 +6,7 @@ I'm Max — a web developer and the person behind **[Build Build Studio](https:/
 
 ## 🏢 My studio · Build Build Studio
 
-[Build Build Studio](https://buildbuild.studio) is my Shenzhen-based web design and development studio. We craft premium brand websites, ecommerce experiences, B2B platforms, and custom web products — combining design, motion, and interactive 3D with solid engineering.
+[Build Build Studio](https://buildbuild.studio) is my Shenzhen-based web design and development studio. We craft premium brand websites, ecommerce experiences, B2B platforms, and custom web products — combining design, motion, and interactive 3D with solid engineering. The studio's process runs from discovery and design through build, launch, and ongoing support.
 
 **What the studio does**
 
