@@ -38,6 +38,7 @@ I'm Max — a web developer and the person behind **[Build Build Studio](https:/
 ## 🏆 GitHub achievements
 
 <p>
+  <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="56" alt="Galaxy Brain achievement" />
   <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="56" alt="Pull Shark achievement" />
   <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="56" alt="Quickdraw achievement" />
   <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="56" alt="YOLO achievement" />
